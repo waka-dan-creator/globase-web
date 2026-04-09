@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>グローブの選び方｜初心者向けおすすめが見つかる Globase</title>
+  <meta name="description" content="野球グローブの選び方を初心者向けに解説。簡単な質問に答えるだけで、自分に合ったおすすめのグローブが見つかります。">
+  <style>
+    * { box-sizing: border-box; }
+
+    :root {
+      --safe-bottom: 110px;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #05070a;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1100px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(5, 7, 10, 0.9);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 0;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 15px;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.72);
+      cursor: pointer;
+      user-select: none;
+      font-weight: 600;
+    }
+
+    .brand-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      display: block;
+      object-fit: cover;
+      flex: none;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.28);
+    }
+
+    .nav {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .nav button,
+    .ghost-btn,
+    .outline-btn,
+    .main-btn,
+    .choice-btn {
+      font: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+    }
+
+    .nav button,
+    .nav a {
+      color: rgba(255,255,255,0.7);
+      padding: 10px 12px;
+      border-radius: 14px;
+      display: inline-block;
+    }
+
+    .nav button:hover,
+    .nav a:hover {
+      background: rgba(255,255,255,0.05);
+      color: #fff;
+    }
+
+    main {
+      padding: 28px 0 var(--safe-bottom);
+    }
+
+    .section {
+      display: none;
+    }
+
+    .section.active {
+      display: block;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(74, 222, 255, 0.12);
+      color: #9eeeff;
+      font-size: 13px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(34px, 6vw, 52px);
+      line-height: 1.2;
+      margin: 0;
+      letter-spacing: -0.03em;
+      color: #fff;
+    }
+
+    h2 {
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.15;
+      margin: 8px 0 0;
+      letter-spacing: -0.03em;
+      color: #fff;
+    }
+
+    .sub {
+      color: #9eeeff;
+      font-size: 14px;
+    }
+
+    .label {
+      color: rgba(255,255,255,0.45);
+      font-size: 14px;
+    }
+
+    .muted {
+      color: rgba(255,255,255,0.62);
+    }
+
+    .card {
+      border: 1px solid rgba(255,255,255,0.08);
+      background: rgba(255,255,255,0.04);
+      border-radius: 28px;
+      padding: 22px;
+    }
+
+    .soft-card {
+      border: 1px solid rgba(255,255,255,0.08);
+      background: rgba(255,255,255,0.04);
+      border-radius: 24px;
+      padding: 20px;
+    }
+
+    .main-btn,
+    .outline-btn {
+      min-height: 48px;
+      padding: 0 18px;
+      border-radius: 18px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: 0.15s ease;
+    }
+
+    .main-btn {
+      background: #ffffff;
+      color: #000000;
+      font-weight: 600;
+    }
+
+    .main-btn:hover {
+      background: #f1f1f1;
+    }
+
+    .outline-btn {
+      border: 1px solid rgba(255,255,255,0.14);
+      color: #ffffff;
+      background: transparent;
+    }
+
+    .outline-btn:hover {
+      background: rgba(255,255,255,0.05);
+    }
+
+    .btn-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 24px;
+    }
+
+    .quiz-wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      min-height: calc(100vh - 180px);
+      display: flex;
+      align-items: center;
+    }
+
+    .progress {
+      width: 100%;
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.08);
+      overflow: hidden;
+      margin-top: 14px;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 100%;
+      background: #9eeeff;
+      transition: width 0.2s ease;
+    }
+
+    .row-between {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .ghost-btn {
+      color: rgba(255,255,255,0.6);
+      padding: 4px 0;
+    }
+
+    .choice-list {
+      display: grid;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .choice-btn {
+      text-align: left;
+      width: 100%;
+      padding: 18px 18px;
+      border-radius: 20px;
+      border: 1px solid rgba(255,255,255,0.08);
+      background: rgba(0,0,0,0.24);
+      color: white;
+      transition: 0.15s ease;
+    }
+
+    .choice-btn:hover {
+      border-color: rgba(158,238,255,0.55);
+      background: rgba(255,255,255,0.04);
+    }
+
+    .results-grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: 1.15fr 0.85fr;
+      align-items: start;
+    }
+
+    .stack {
+      display: grid;
+      gap: 16px;
+    }
+
+    .highlight {
+      border: 1px solid rgba(158,238,255,0.22);
+      background: rgba(158,238,255,0.06);
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: #ffffff;
+      color: #000000;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .image-box {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: 22px;
+      border: 1px solid rgba(255,255,255,0.08);
+      background: rgba(255,255,255,0.04);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 14px;
+      padding: 12px;
+    }
+
+    .image-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .small-grid {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .tag {
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.07);
+      color: white;
+      font-size: 13px;
+    }
+
+    .fixed-app-cta {
+      position: fixed;
+      left: 50%;
+      bottom: max(18px, env(safe-area-inset-bottom));
+      transform: translateX(-50%);
+      z-index: 60;
+      pointer-events: none;
+      width: calc(100% - 32px);
+      display: flex;
+      justify-content: center;
+    }
+
+    .fixed-app-cta a {
+      pointer-events: auto;
+      min-height: 42px;
+      padding: 0 18px;
+      font-size: 14px;
+      background: rgba(255,255,255,0.9);
+      color: #000;
+      border-radius: 999px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.16);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.7);
+    }
+
+    .fixed-app-cta a:hover {
+      background: #fff;
+    }
+
+    @media (max-width: 900px) {
+      .results-grid,
+      .small-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav {
+        display: none;
+      }
+
+      main {
+        padding-top: 18px;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .fixed-app-cta {
+        width: calc(100% - 24px);
+      }
+
+      .fixed-app-cta a {
+        min-height: 40px;
+        padding: 0 16px;
+        font-size: 13px;
+      }
+
+      .brand-icon {
+        width: 34px;
+        height: 34px;
+        border-radius: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <div class="brand" onclick="showSection('home')">
+        <img src="icon.png" alt="Globase icon" class="brand-icon">
+        <span>Globase</span>
+      </div>
+      <div class="nav">
+        <button onclick="showSection('home')">トップ</button>
+        <button onclick="startQuiz()">探す</button>
+        <a href="https://note.com/globase_lab" target="_blank" rel="noopener noreferrer">学ぶ</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="section active">
+      <div style="max-width:860px;margin:100px auto 60px;text-align:center;">
+        <div class="badge">Globase</div>
+        <h1>ここから始まる、新しいグローブ選び</h1>
+        <p style="margin-top:16px;color:rgba(255,255,255,0.72);font-size:16px;">簡単な質問に答えるだけで、自分に合ったグローブが見つかります</p>
+      </div>
+
+      <div style="max-width:980px;margin:0 auto;display:grid;gap:18px;grid-template-columns:repeat(2,minmax(0,1fr));">
+        <button onclick="startQuiz()" class="card" style="text-align:left;cursor:pointer;transition:.15s ease;">
+          <div class="label">探す</div>
+          <div style="font-size:28px;font-weight:700;margin-top:8px;color:#fff;">自分に合うグローブを探す</div>
+          <p class="muted" style="margin-top:10px;">簡単な質問に答えるだけで、あなたに合うグローブを3つ表示。</p>
+        </button>
+
+        <a href="https://note.com/globase_lab" target="_blank" rel="noopener noreferrer" class="card" style="display:block;text-align:left;transition:.15s ease;">
+          <div class="label">学ぶ</div>
+          <div style="font-size:28px;font-weight:700;margin-top:8px;color:#fff;">Globase Labで学ぶ</div>
+          <p class="muted" style="margin-top:10px;">様々な視点から、グローブ選びの考え方を知る。</p>
+        </a>
+      </div>
+
+      <div style="max-width:720px;margin:40px auto 0;text-align:center;">
+        <p style="color:rgba(255,255,255,0.6);font-size:14px;line-height:1.8;">
+          野球グローブは、ポジションやサイズによって使いやすさが変わります。
+          初心者でも基本を押さえれば、自分に合ったグローブを選ぶことができます。
+          このページでは、簡単な質問に答えるだけでおすすめのグローブを見つけられます。
+        </p>
+      </div>
+    </section>
+
+    <section id="quiz" class="section">
+      <div class="quiz-wrap">
+        <div class="card" style="width:100%;">
+          <div class="row-between">
+            <button class="ghost-btn" onclick="goBackQuiz()">戻る</button>
+            <div class="label"><span id="quizStepText">質問</span></div>
+          </div>
+          <div class="progress"><div class="progress-bar" id="quizProgress"></div></div>
+          <h2 id="quizTitle">ポジションは決まっていますか？</h2>
+          <div class="choice-list" id="quizChoices"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="results" class="section">
+      <div style="margin-bottom:24px;">
+        <div class="sub">結果</div>
+        <h2>おすすめ</h2>
+        <p class="muted" id="resultsLead" style="margin-top:12px;">気になるカードを押すと、詳細でサイズや価格も見られます。</p>
+      </div>
+
+      <div class="results-grid">
+        <div class="card highlight" id="mainResultCard">
+          <div class="row-between">
+            <div class="pill">おすすめ</div>
+            <div class="label">一押し</div>
+          </div>
+          <div class="image-box" id="mainImageBox"></div>
+          <div style="margin-top:18px;" class="label" id="mainMeta"></div>
+          <div style="font-size:28px;font-weight:700;margin-top:4px;color:#fff;" id="mainName"></div>
+          <p class="muted" id="mainSummary" style="margin-top:12px;"></p>
+          <div class="btn-row">
+            <button class="main-btn" id="mainDetailButton">詳しく見る</button>
+          </div>
+        </div>
+
+        <div class="stack" id="sideResults"></div>
+      </div>
+    </section>
+
+    <section id="detail" class="section">
+      <button class="ghost-btn" onclick="showSection('results')">結果に戻る</button>
+
+      <div class="results-grid" style="margin-top:14px;">
+        <div class="card" id="detailImageCard">
+          <div class="image-box"></div>
+        </div>
+
+        <div class="card">
+          <div class="sub" id="detailMaker"></div>
+          <h2 id="detailName"></h2>
+          <div class="tag-row" id="detailTags"></div>
+          <p style="margin-top:18px;color:rgba(255,255,255,0.75);" id="detailText"></p>
+
+          <div class="btn-row" id="detailButtonRow"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="categories" class="section">
+      <div style="margin-bottom:24px;">
+        <div class="sub">カテゴリ</div>
+        <h2>入口ページの一覧</h2>
+        <p class="muted" style="margin-top:12px;">ここからそのまま候補を見ることもできます。</p>
+      </div>
+      <div class="small-grid" id="categoryGrid"></div>
+    </section>
+
+    <section id="notes" class="section">
+      <div style="margin-bottom:24px;">
+        <div class="sub">Globase Lab</div>
+        <h2>知るための記事</h2>
+        <p class="muted" style="margin-top:12px;">グローブ選びの考え方を、様々な視点から整理しています。</p>
+      </div>
+      <div class="small-grid" id="noteGrid"></div>
+    </section>
+  </main>
+
+  <div class="fixed-app-cta">
+    <a
+      href="https://apps.apple.com/jp/app/globase/id6755428184?l=en-US"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="アプリで詳しく探す"
+    >
+      アプリで詳しく探す
+    </a>
+  </div>
+
+  <script>
+    const GAS_URL = 'https://script.google.com/macros/s/AKfycbxDogozpBmdAY9o5LIAAEWyunKpKebX324jwiXrBL9FEGzCqQjDu2ARTWi32MbnoSvN/exec';
+
+    let catalog = {};
+    let currentCards = [];
+    let quizPrev = 'home';
+    let dataLoaded = false;
+
+    function activateSection(id) {
+      document.querySelectorAll('.section').forEach(section => section.classList.remove('active'));
+      const target = document.getElementById(id);
+      if (target) target.classList.add('active');
+    }
+
+    function showSection(id, push = true) {
+      activateSection(id);
+      if (push) history.pushState({ section: id }, '', '#' + id);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function setQuizChoices(title, choices, backTarget) {
+      document.getElementById('quizTitle').textContent = title;
+      quizPrev = backTarget;
+      const wrap = document.getElementById('quizChoices');
+      wrap.innerHTML = '';
+      choices.forEach(choice => {
+        const btn = document.createElement('button');
+        btn.className = 'choice-btn';
+        btn.innerHTML = `<div style="font-size:18px;">${escapeHtml(choice.label)}</div>${choice.sub ? `<div class="label" style="margin-top:6px;">${escapeHtml(choice.sub)}</div>` : ''}`;
+        btn.addEventListener('click', choice.onClick);
+        wrap.appendChild(btn);
+      });
+    }
+
+    function goBackQuiz() {
+      showSection(quizPrev);
+    }
+
+    function startQuiz() {
+      if (!dataLoaded) {
+        alert('データの読み込みがまだ終わっていません。少し待ってからもう一度お試しください。');
+        return;
+      }
+
+      setQuizChoices('ポジションは決まっていますか？', [
+        { label: 'はい', onClick: renderPositionStep },
+        { label: 'いいえ', onClick: renderNoPositionStep }
+      ], 'home');
+      updateQuizProgress(0.33);
+      showSection('quiz');
+    }
+
+    function renderPositionStep() {
+      setQuizChoices('どこを守る予定ですか？', [
+        { label: '投手用', onClick: () => renderSizeStep('投手用') },
+        { label: '内野手用', onClick: () => renderSizeStep('内野手用') },
+        { label: '外野手用', onClick: () => renderSizeStep('外野手用') },
+        { label: '捕手用', onClick: () => renderResults('捕手用') },
+        { label: '一塁手用', onClick: () => renderResults('一塁手用') }
+      ], 'quiz');
+      updateQuizProgress(0.66);
+    }
+
+    function renderNoPositionStep() {
+      setQuizChoices('どちらに近いですか？', [
+        { label: 'おすすめから選びたい', onClick: () => renderSizeStep('おすすめ') },
+        { label: 'オールラウンドで使いたい', onClick: () => renderResults('オールラウンド') }
+      ], 'quiz');
+      updateQuizProgress(0.66);
+    }
+
+    function renderSizeStep(position) {
+      setQuizChoices('どちらがいいですか？', [
+        { label: '小さめ', sub: '動かしやすい', onClick: () => renderResults(`${position}|小さめ`) },
+        { label: '大きめ', sub: 'しっかり捕れる', onClick: () => renderResults(`${position}|大きめ`) }
+      ], 'quiz');
+      updateQuizProgress(1);
+    }
+
+    function updateQuizProgress(ratio) {
+      document.getElementById('quizProgress').style.width = `${Math.max(0, Math.min(1, ratio)) * 100}%`;
+    }
+
+    function makeCardClickable(card, onClick) {
+      card.style.cursor = 'pointer';
+      card.setAttribute('role', 'button');
+      card.tabIndex = 0;
+      card.addEventListener('click', onClick);
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          onClick();
+        }
+      });
+    }
+
+    function renderResults(key) {
+      currentCards = catalog[key] || [];
+      if (!currentCards.length) {
+        alert('このカテゴリのデータがありません。');
+        return;
+      }
+
+      const titleMap = {
+        '投手用|小さめ': '投手用｜小さめのおすすめ',
+        '投手用|大きめ': '投手用｜大きめのおすすめ',
+        '内野手用|小さめ': '内野手用｜小さめのおすすめ',
+        '内野手用|大きめ': '内野手用｜大きめのおすすめ',
+        '外野手用|小さめ': '外野手用｜小さめのおすすめ',
+        '外野手用|大きめ': '外野手用｜大きめのおすすめ',
+        'おすすめ|小さめ': 'おすすめ｜小さめの候補',
+        'おすすめ|大きめ': 'おすすめ｜大きめの候補',
+        '捕手用': '捕手用のおすすめ',
+        '一塁手用': '一塁手用のおすすめ',
+        'オールラウンド': 'オールラウンドのおすすめ'
+      };
+
+      document.querySelector('#results .sub').textContent = '結果';
+      document.querySelector('#results h2').textContent = titleMap[key] || 'おすすめ';
+      document.getElementById('resultsLead').textContent = '気になるカードを押すと、詳細でサイズや価格も見られます。';
+
+      const main = currentCards[0];
+      document.getElementById('mainMeta').textContent = `${main.maker} / ${main.position}`;
+      document.getElementById('mainName').textContent = `${main.line} ${main.model}`.trim();
+      document.getElementById('mainSummary').textContent = formatPrice(main.price);
+      document.getElementById('mainImageBox').innerHTML = main.imageUrl ? `<img src="${escapeHtmlAttr(main.imageUrl)}" alt="${escapeHtmlAttr(main.line)}" />` : '';
+
+      const mainCard = document.getElementById('mainResultCard');
+      const newMainCard = mainCard.cloneNode(true);
+      mainCard.parentNode.replaceChild(newMainCard, mainCard);
+      makeCardClickable(newMainCard, () => openDetail(0));
+      newMainCard.querySelector('#mainDetailButton').addEventListener('click', (e) => {
+        e.stopPropagation();
+        openDetail(0);
+      });
+
+      const side = document.getElementById('sideResults');
+      side.innerHTML = '';
+      currentCards.slice(1).forEach((item, index) => {
+        const box = document.createElement('div');
+        box.className = 'soft-card';
+        box.innerHTML = `
+          <div style="display:flex;gap:14px;align-items:center;">
+            <div style="width:88px;height:88px;border-radius:18px;overflow:hidden;background:rgba(255,255,255,0.04);flex:none;display:flex;align-items:center;justify-content:center;padding:8px;">
+              ${item.imageUrl ? `<img src="${escapeHtmlAttr(item.imageUrl)}" alt="${escapeHtmlAttr(item.line)}" style="width:100%;height:100%;object-fit:contain;display:block;" />` : ''}
+            </div>
+            <div>
+              <div class="label">${escapeHtml(item.maker)}</div>
+              <div style="font-size:22px;font-weight:700;margin-top:4px;color:#fff;">${escapeHtml((item.line + ' ' + item.model).trim())}</div>
+              <p class="muted">${escapeHtml(formatPrice(item.price))}</p>
+              <button class="main-btn" style="min-height:40px;margin-top:8px;">詳しく見る</button>
+            </div>
+          </div>
+        `;
+        makeCardClickable(box, () => openDetail(index + 1));
+        box.querySelector('button').addEventListener('click', (e) => {
+          e.stopPropagation();
+          openDetail(index + 1);
+        });
+        side.appendChild(box);
+      });
+
+      showSection('results');
+    }
+
+    function openDetail(index) {
+      const item = currentCards[index];
+      if (!item) return;
+
+      document.getElementById('detailImageCard').innerHTML = `
+        <div class="image-box" style="margin-top:0;">
+          ${item.imageUrl ? `<img src="${escapeHtmlAttr(item.imageUrl)}" alt="${escapeHtmlAttr(item.line)}" />` : ''}
+        </div>
+      `;
+
+      document.getElementById('detailMaker').textContent = item.maker;
+      document.getElementById('detailName').textContent = `${item.line} ${item.model}`.trim();
+      document.getElementById('detailText').textContent = item.description || '';
+
+      const tags = document.getElementById('detailTags');
+      tags.innerHTML = '';
+
+      [
+        item.maker,
+        item.line,
+        item.model,
+        formatPrice(item.price),
+        [item.size, item.inch].filter(Boolean).join(' / ')
+      ].filter(Boolean).forEach(text => {
+        const tag = document.createElement('div');
+        tag.className = 'tag';
+        tag.textContent = text;
+        tags.appendChild(tag);
+      });
+
+      const btnRow = document.getElementById('detailButtonRow');
+      btnRow.innerHTML = '';
+
+      if (item.officialUrl) {
+        const officialBtn = document.createElement('a');
+        officialBtn.className = 'outline-btn';
+        officialBtn.href = item.officialUrl;
+        officialBtn.target = '_blank';
+        officialBtn.rel = 'noopener noreferrer';
+        officialBtn.textContent = '公式サイトを見る';
+        btnRow.appendChild(officialBtn);
+      }
+
+      if (item.shopUrl) {
+        const shopBtn = document.createElement('a');
+        shopBtn.className = 'outline-btn';
+        shopBtn.href = item.shopUrl;
+        shopBtn.target = '_blank';
+        shopBtn.rel = 'noopener noreferrer';
+        shopBtn.textContent = '価格を比較する';
+        btnRow.appendChild(shopBtn);
+      }
+
+      showSection('detail');
+    }
+
+    function renderCategories() {
+      const grid = document.getElementById('categoryGrid');
+      grid.innerHTML = '';
+      [
+        { title:'内野手用', desc:'守備の中心で使いやすい候補を見る', onClick:() => renderResults('内野手用|小さめ') },
+        { title:'投手用', desc:'投手向けの入りやすい候補を見る', onClick:() => renderResults('投手用|小さめ') },
+        { title:'外野手用', desc:'外野で使いやすい候補を見る', onClick:() => renderResults('外野手用|大きめ') },
+        { title:'おすすめ', desc:'ポジション未定でも選びやすい候補を見る', onClick:() => renderResults('おすすめ|小さめ') },
+        { title:'オールラウンド', desc:'複数ポジション向けを見る', onClick:() => renderResults('オールラウンド') }
+      ].forEach((cat, i) => {
+        const box = document.createElement('div');
+        box.className = 'soft-card';
+        box.innerHTML = `
+          <div class="label">0${i + 1}</div>
+          <div style="font-size:24px;font-weight:700;margin-top:6px;color:#fff;">${escapeHtml(cat.title)}</div>
+          <p class="muted">${escapeHtml(cat.desc)}</p>
+          <button class="main-btn" style="min-height:40px;margin-top:8px;">見る</button>
+        `;
+        box.querySelector('button').addEventListener('click', cat.onClick);
+        grid.appendChild(box);
+      });
+    }
+
+    function renderNotes() {
+      const grid = document.getElementById('noteGrid');
+      grid.innerHTML = '';
+      [
+        { title:'初心者向け グローブの選び方', desc:'最初に何を見ればいいかを整理する入口記事。' },
+        { title:'内野と外野で何が違うのか', desc:'ポジションごとの考え方を短く整理する記事。' },
+        { title:'価格帯でどう違う？', desc:'価格で迷う人向けに見方を整理する記事。' }
+      ].forEach(note => {
+        const box = document.createElement('div');
+        box.className = 'soft-card';
+        box.innerHTML = `
+          <div class="label">Globase Lab</div>
+          <div style="font-size:24px;font-weight:700;margin-top:6px;color:#fff;">${escapeHtml(note.title)}</div>
+          <p class="muted">${escapeHtml(note.desc)}</p>
+          <a class="outline-btn" style="min-height:40px;margin-top:8px;" href="https://note.com/globase_lab" target="_blank" rel="noopener noreferrer">記事を見る</a>
+        `;
+        grid.appendChild(box);
+      });
+    }
+
+    function normalizeCategory(value) {
+      const raw = String(value || '').trim();
+
+      const map = {
+        '投手用小': '投手用|小さめ',
+        '投手用大': '投手用|大きめ',
+        '内野手用小': '内野手用|小さめ',
+        '内野手用大': '内野手用|大きめ',
+        '外野手用小': '外野手用|小さめ',
+        '外野手用大': '外野手用|大きめ',
+        '捕手用': '捕手用',
+        '一塁手用': '一塁手用',
+        'おすすめ小': 'おすすめ|小さめ',
+        'おすすめ大': 'おすすめ|大きめ',
+        'オールラウンド': 'オールラウンド',
+
+        '投手用|小さめ': '投手用|小さめ',
+        '投手用|大きめ': '投手用|大きめ',
+        '内野手用|小さめ': '内野手用|小さめ',
+        '内野手用|大きめ': '内野手用|大きめ',
+        '外野手用|小さめ': '外野手用|小さめ',
+        '外野手用|大きめ': '外野手用|大きめ',
+        'おすすめ|小さめ': 'おすすめ|小さめ',
+        'おすすめ|大きめ': 'おすすめ|大きめ'
+      };
+
+      return map[raw] || raw;
+    }
+
+    function toCard(item) {
+      const maker = clean(item['メーカー']);
+      const position = clean(item['ポジション']);
+      const line = clean(item['シリーズ']);
+      const model = clean(item['型番']) || clean(item['品番']);
+      const size = clean(item['サイズ']);
+      const inch = clean(item['インチ換算']);
+      const price = clean(item['価格']);
+      const description = clean(item['説明']);
+      const officialUrl = clean(item['公式URL']);
+      const imageUrl = clean(item['画像URL']) || clean(item['追加画像URL']);
+      const shopUrl = clean(item['販売URL']);
+
+      return {
+        maker,
+        position,
+        line,
+        model,
+        size,
+        inch,
+        price,
+        description,
+        officialUrl,
+        imageUrl,
+        shopUrl
+      };
+    }
+
+    function clean(value) {
+      return String(value ?? '').trim();
+    }
+
+    function formatPrice(value) {
+      const n = Number(String(value || '').replace(/[^\d.-]/g, ''));
+      return Number.isFinite(n) && n > 0 ? `¥${n.toLocaleString('ja-JP')}` : '';
+    }
+
+    function escapeHtml(value) {
+      return String(value ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function escapeHtmlAttr(value) {
+      return escapeHtml(value);
+    }
+
+    async function loadCatalogFromGas() {
+      try {
+        const res = await fetch(GAS_URL, {
+          method: 'GET',
+          cache: 'no-store'
+        });
+
+        if (!res.ok) {
+          throw new Error(`HTTP ${res.status}`);
+        }
+
+        const json = await res.json();
+
+        if (!json || json.ok !== true || !Array.isArray(json.items)) {
+          throw new Error('JSON形式が想定と違います');
+        }
+
+        const grouped = {};
+
+        json.items.forEach(item => {
+          const key = normalizeCategory(item['表示カテゴリ']);
+          if (!key) return;
+
+          if (!grouped[key]) grouped[key] = [];
+          grouped[key].push(item);
+        });
+
+        Object.keys(grouped).forEach(key => {
+          grouped[key].sort((a, b) => {
+            const av = Number(String(a['表示順'] || '').replace(/[^\d.-]/g, ''));
+            const bv = Number(String(b['表示順'] || '').replace(/[^\d.-]/g, ''));
+            const an = Number.isFinite(av) ? av : 999999;
+            const bn = Number.isFinite(bv) ? bv : 999999;
+            return an - bn;
+          });
+        });
+
+        const nextCatalog = {};
+        Object.keys(grouped).forEach(key => {
+          nextCatalog[key] = grouped[key]
+            .map(toCard)
+            .filter(card => card.model || card.line || card.maker);
+        });
+
+        catalog = nextCatalog;
+        dataLoaded = true;
+      } catch (error) {
+        dataLoaded = false;
+        console.error('データを読み込めませんでした:', error);
+      }
+    }
+
+    window.addEventListener('popstate', function(event) {
+      const section = event.state?.section || location.hash.replace('#', '') || 'home';
+      activateSection(section);
+    });
+
+    window.addEventListener('load', async function() {
+      renderCategories();
+      renderNotes();
+      await loadCatalogFromGas();
+      const initial = location.hash.replace('#', '') || 'home';
+      activateSection(initial);
+      history.replaceState({ section: initial }, '', '#' + initial);
+    });
+  </script>
+</body>
+</html>
